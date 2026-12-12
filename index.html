@@ -1,320 +1,246 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RocketAir | Design + Strategy</title>
-    <link rel="shortcut icon"
-        href="https://cdn.prod.website-files.com/6205ecdcec584c56193d6121/624a2a416b2e589c9c2af9bb_rocketair-favicon.png"
-        type="image/x-icon">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#000000">
+    <title>RocketAir-Inspired </title>
+    <meta name="description" content="An unofficial frontend study inspired by RocketAir, exploring responsive typography, scroll-driven motion, and interactive video previews.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="RocketAir-Inspired">
+    <meta property="og:description" content="A responsive frontend study in expressive typography, motion, and interactive video. Inspired by RocketAir.">
+    <meta property="og:image" content="/images/rocketair.png">
+    <meta property="og:image:width" content="1872">
+    <meta property="og:image:height" content="931">
+    <meta property="og:image:alt" content="Homepage of the RocketAir-inspired project">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/6205ecdcec584c56193d6121/624a2a416b2e589c9c2af9bb_rocketair-favicon.png">
     <link rel="stylesheet" href="style.css">
-</head>
-
-<body data-scroll-container>
-    <div class="nav">
-        <img src="https://cdn.prod.website-files.com/6205ecdcec584c56193d6121/625008de558fafd4df9501ab_logo_RocketAir.svg"
-            alt=""></img>
-        <div class="inner-nav">
-            <button>Get in Touch</button>
-            <span id="icon" class="material-symbols-outlined">
-                apps
-            </span>
-        </div>
-    </div>
-    <div class="small-text">
-        <h1 id="start">Digital </h1>
-        <div class="small-text-inner">
-
-            <h1>experiences</h1>
-            <div class="line"></div>
-            <h1>that </h1>
-        </div>
-        <h1 id="end">Win by Design&trade;</h1>
-    </div>
-    <div class="small-text-part">
-        <h4>check out the hype <span class="material-symbols-outlined">
-                arrow_downward_alt
-            </span></h4>
-    </div>
-    <div class="video-container">
-        <video loop muted autoplay
-            src="https://cdn.prod.website-files.com/6205ecdcec584c56193d6121/6306565a2fc10d28a0829211_RocketAir_Design_Reel_2022_Thumbnail_1920_2-transcode.mp4"></video>
-        <div class="circle">Play</div>
-
-    </div>
-    <div class="big-text">
-        <h1>RocketAir is a design and strategy <br> company with an adaptive approach <br> to problem solving.</h1>
-    </div>
-
-    <div class="mini-text">
-        <div class="part-start">
-            <h2>We call it</h2>
-            <div class="long-line"></div>
-        </div>
-        <div class="part-middle">
-            <h1>Orbital</h1>
-        </div>
-        <div class="part-end">
-            <h1>Design</h1>
-            <button class="about">Get to know us</button>
-        </div>
-
-    </div>
-
-    <div class="tabs">
-        <div id="first" class="tab">
-            <div class="visible-tab">
-                <h1>Brand</h1>
-                <span class="material-symbols-outlined">
-                    arrow_forward
-                </span>
-
-            </div>
-            <p>Unique Brand Identities that make a mark.</p>
-        </div>
-        <div id="" class="tab">
-            <div class="visible-tab">
-                <h1>Product</h1>
-                <span class="material-symbols-outlined">
-                    arrow_forward
-                </span>
-
-            </div>
-            <p>Intuitive digital product that people get.</p>
-        </div>
-        <div id="" class="tab">
-            <div class="visible-tab">
-                <h1>Motion</h1>
-                <span class="material-symbols-outlined">
-                    arrow_forward
-                </span>
-
-            </div>
-            <p>Compelling animation that inspires action.</p>
-
-        </div>
-        <div id="last" class="tab">
-            <div class="circle-text">
-                <svg width="250" height="250" viewBox="0 0 250 250">
-
-                    <path id="circlePath" d="M 125,125 m -100,0 a 100,100 0 1,1 200,0 a 100,100 0 1,1 -200,0"
-                        fill="none" />
-
-
-                    <text font-size="14" font-family="Arial" fill="white">
-                        <textPath href="#circlePath" startOffset="0%">
-                            - what we do - what we do - what we do - what we do - what we do - what we do - what we do -
-                            what we do
-                        </textPath>
-                    </text>
-                </svg>
-                <div class="dot"></div>
-            </div>
-            <div class="video-wrapper">
-                <video id="tabVideo" loop muted></video>
-            </div>
-        </div>
-        <div class="dot"></div>
-    </div>
-
-    <!-- <div class="scroller">
-        <div id="container">
-            <div id="text">
-                <p class="text">We partner with</p>
-                <p class="text">forward-thinking</p>
-                <p class="text">enterprises and startups.</p>
-            </div>
-
-            <div class="scroll-div">
-                <div class="custom-cursor">Drag</div>
-                <div id="scroll-container">
-                    <div class="card">
-                        <div id="img-1">
-                            <img src="images/img-1.svg" alt="Logo 1">
-                        </div>
-                        <div id="sentence-1">
-                            <p>Scalable design for a global forest accelerator. We partnered with the growing climate
-                                tech startup to evolve their brand and web experience for a better future.</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div id="img-2"><img src="images/img-2.svg" alt="Logo 2"></div>
-                        <div id="sentence-2">
-                            <p>Understanding what learners want. Using insights from user interviews, we helped the
-                                edtech startup Coursera evolve the UX of their MasterTrack® Certificate product to drive
-                                enrollment.</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div id="img-3"><img src="images/img-3.svg" alt="Logo 3"></div>
-                        <div id="sentence-3">
-                            <p>A trusted design partner for the premier VC in fintech. With strategy-led, systematic
-                                design, we help QED’s portfolio companies bring new brands and products to market.</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div id="img-4"><img src="images/img-4.svg" alt="Logo 4"></div>
-                        <div id="sentence-4">
-                            <p>Bridging the gap for the connected enterprise. Using abstract 3D models, we created
-                                unique animation to show how Software AG helps businesses reach their digitally
-                                transformed future.</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div id="img-5"><img src="images/img-5.svg" alt="Logo 5"></div>
-                        <div id="sentence-5">
-                            <p>Creative fuel for a leader in real-time data and analytics. Augmenting their marketing
-                                team, we helped Qlik drive engagement among internal and external audiences.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
-        </div>
-    </div> -->
-    <!-- <div class="section-big">
-        <h1>WORK</h1>
-    </div> -->
-    <div class="section-images">
-        <div class="layer one rellax" data-rellax-speed="-4">
-            <img src="images/img-1.jpg" alt="Slow Image">
-            <h3>NewLimit</h3>
-            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quam, itaque?</p>
-
-
-        </div>
-        <div class="layer two rellax" data-rellax-speed="3">
-            <img src="images/img-2.jpg" alt="Fast Image">
-            <h3>Surf Internet</h3>
-            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quam, itaque?</p>
-
-        </div>
-        <div class="layer three rellax" data-rellax-speed="-1">
-            <img src="images/img-3.jpg" alt="Medium Image">
-            <h3>FocusVision</h3>
-            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quam, itaque?</p>
-
-        </div>
-        <div class="view-case-study">View <br> Case study</div>
-    </div>
-    <div class="section-text">
-        <div class="upper">
-            <h1>Take a look</h1>
-        </div>
-        <div class="upper-lower">
-            <h1>at what </h1>
-            <div class="line-between"></div>
-            <h1>we can</h1>
-        </div>
-        <div class="lower">
-            <h1>do for you</h1>
-        </div>
-    </div>
-    <div class="work">
-        <div class="work-circle">All work</div>
-
-        <div class="marquee-container">
-            <div class="marquee marquee-left">
-                <span>• Creative Solutions • Brand Identity • Digital Experiences •</span>
-            </div>
-        </div>
-
-        <div class="marquee-container">
-            <div class="marquee marquee-right">
-                <span>• Web Development • UX/UI Design • Motion Graphics •</span>
-            </div>
-        </div>
-    </div>
-
-    <div class="footer">
-        <div class="footer-left">
-            <div class="left-up">
-                <h1>Fuel For Thought</h1>
-                <h4>A casual hello from the RocketAir Crew filled with insights, inspiration, and good vibes only.</h4>
-
-            </div>
-            <div class="left-middle">
-                <img src="https://cdn.prod.website-files.com/6205ecdcec584c56193d6121/6246217a2a1efb208cb41ffa_badge-fueled_news.svg"
-                    alt="">
-            </div>
-            <div class="left-down">
-                <input type="text" placeholder="Email">
-                <button id="subscribe">Subscribe</button>
-            </div>
-        </div>
-        <div class="footer-right">
-            <div class="right-div">
-                <h1>Work</h1>
-            </div>
-            <div class="right-div">
-                <h1>About</h1>
-            </div>
-            <div class="right-div">
-                <h1>Services</h1>
-            </div>
-            <div class="right-div">
-                <h1>Verticals</h1>
-            </div>
-            <div class="right-div">
-                <h1>Careers</h1>
-            </div>
-            <div class="right-div">
-                <h1>Ideas</h1>
-            </div>
-            <div class="right-div">
-                <h1>News</h1>
-            </div>
-            <div class="right-div">
-                <h1>Contact</h1>
-            </div>
-            <div class="social-div">
-                <div class="socials">
-                    <div class="social-icon">
-                        <span class="material-symbols-outlined">
-                            language
-                        </span>
-                    </div>
-                    <div class="social-icon">
-                        <span class="material-symbols-outlined">
-                            incomplete_circle
-                        </span>
-                    </div>
-                    <div class="social-icon">
-                        <span class="material-symbols-outlined">
-                            check_in_out
-                        </span>
-                    </div>
-                    <div class="social-icon">
-
-                        <span class="material-symbols-outlined">
-                            language_international
-                        </span>
-                    </div>
-
-
-
-                </div>
-                <p>Privacy Policy</p>
-            </div>
-        </div>
-    </div>
-
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
         integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/rellax/1.12.1/rellax.js"
+        crossorigin="anonymous"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/rellax/1.12.1/rellax.js"
         integrity="sha512-qk0XupXlge1h9I63+bC7K8850xgWnUjTgSNkfLnsqc7dWdx4031UbKjKs2cuRxsNXymkSjyzSCiryVouU74zkg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        crossorigin="anonymous"></script>
+    <script defer src="script.js"></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <a class="wordmark" href="#top" aria-label="RocketAir home"><span>RocketAir</span><img alt=""
+                src="https://cdn.prod.website-files.com/6205ecdcec584c56193d6121/625008de558fafd4df9501ab_logo_RocketAir.svg"></a>
+        <div class="header-actions">
+            <a class="pill contact-link" href="#contact">Get in Touch</a>
+            <details class="site-menu">
+                <summary aria-label="Open menu"><span class="menu-icon" aria-hidden="true"><span></span></span></summary>
+                <nav aria-label="Main navigation">
+                    <a href="#about"><span class="menu-index" aria-hidden="true">01</span><span class="menu-title">About</span><span class="menu-arrow" aria-hidden="true">↗</span></a>
+                    <a href="#services"><span class="menu-index" aria-hidden="true">02</span><span class="menu-title">Services</span><span class="menu-arrow" aria-hidden="true">↗</span></a>
+                    <a href="#partners"><span class="menu-index" aria-hidden="true">03</span><span class="menu-title">Partners</span><span class="menu-arrow" aria-hidden="true">↗</span></a>
+                    <a href="#work"><span class="menu-index" aria-hidden="true">04</span><span class="menu-title">Work</span><span class="menu-arrow" aria-hidden="true">↗</span></a>
+                    <a href="#contact"><span class="menu-index" aria-hidden="true">05</span><span class="menu-title">Contact</span><span class="menu-arrow" aria-hidden="true">↗</span></a>
+                    <p class="menu-signoff">Win by Design™</p>
+                </nav>
+            </details>
+        </div>
+    </header>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <main id="main">
+        <section class="hero frame" aria-labelledby="hero-title">
+            <h1 id="hero-title" class="display hero-title">
+                <span class="display-row hero-lead">Digital</span>
+                <span class="display-row split-row">
+                    <span>experiences</span><span class="rule" aria-hidden="true"></span><span>that</span>
+                </span>
+                <span class="display-row end-row">Win by Design™</span>
+            </h1>
+            <a class="reel-link" href="#reel">Check out the hype <span aria-hidden="true">↓</span></a>
+        </section>
 
-    <script src="script.js"></script>
+        <section id="reel" class="reel" aria-label="RocketAir design reel">
+            <video controls loop muted playsinline preload="metadata" aria-label="RocketAir design reel"
+                src="https://cdn.prod.website-files.com/6205ecdcec584c56193d6121/6306565a2fc10d28a0829211_RocketAir_Design_Reel_2022_Thumbnail_1920_2-transcode.mp4"></video>
+            <button class="reel-toggle pill" type="button" hidden>Play reel</button>
+            <span class="play-cursor" aria-hidden="true" hidden>Play</span>
+            <p class="media-status" role="status" hidden></p>
+        </section>
+
+        <section id="about" class="intro frame" aria-labelledby="about-title">
+            <h2 id="about-title">RocketAir is a design and strategy company with an adaptive approach to problem solving.</h2>
+        </section>
+
+        <section class="orbital frame" aria-labelledby="orbital-title">
+            <p class="orbital-kicker"><span>We call it</span><span class="rule" aria-hidden="true"></span></p>
+            <h2 id="orbital-title" aria-label="Orbital Design"><span class="orbital-word">Orbital</span> <span class="orbital-word">Design</span></h2>
+            <div class="orbital-actions">
+                <a class="pill" href="#services">Get to know us</a>
+                <span class="orbital-orbit" aria-hidden="true"><span></span></span>
+            </div>
+        </section>
+
+        <section id="services" class="services" aria-labelledby="services-title">
+            <h2 id="services-title" class="sr-only">Services</h2>
+            <article class="service">
+                <div class="service-copy">
+                    <span class="service-index" aria-hidden="true">01 / 03</span>
+                    <h3><a class="service-link" href="https://assets.website-files.com/6205ecdcec584c56193d6121/625049f25321603541f849ab_Brand_Work_noWindow_540x1080-transcode.mp4" data-service="Brand">
+                        Brand<span class="service-arrow" aria-hidden="true">↗</span>
+                    </a></h3>
+                    <p>Distinctive brand identities that make a mark.</p>
+                </div>
+                <div class="service-slot" aria-hidden="true"><span></span></div>
+            </article>
+            <article class="service">
+                <div class="service-copy">
+                    <span class="service-index" aria-hidden="true">02 / 03</span>
+                    <h3><a class="service-link" href="https://assets.website-files.com/6205ecdcec584c56193d6121/62bd5211d2734d33b4f1f3e8_Product_Work_noWindow_540x1080_v2-transcode.mp4" data-service="Product">
+                        Product<span class="service-arrow" aria-hidden="true">↗</span>
+                    </a></h3>
+                    <p>Intuitive digital products that people get.</p>
+                </div>
+                <div class="service-slot" aria-hidden="true"><span></span></div>
+            </article>
+            <article class="service">
+                <div class="service-copy">
+                    <span class="service-index" aria-hidden="true">03 / 03</span>
+                    <h3><a class="service-link" href="https://assets.website-files.com/6205ecdcec584c56193d6121/62504a9bfb995aa187002397_Motion_Work_noWindow_540x1080-transcode.mp4" data-service="Motion">
+                        Motion<span class="service-arrow" aria-hidden="true">↗</span>
+                    </a></h3>
+                    <p>Compelling animation that inspires action.</p>
+                </div>
+                <div class="service-slot" aria-hidden="true"><span></span></div>
+            </article>
+            <div class="preview-panel" aria-hidden="true">
+                <div class="preview-idle" aria-hidden="true">
+                    <svg viewBox="0 0 250 250">
+                        <path id="service-circle" d="M 125,125 m -100,0 a 100,100 0 1,1 200,0 a 100,100 0 1,1 -200,0" fill="none"/>
+                        <text class="preview-ring" fill="currentColor" font-family="Arial, sans-serif" font-size="14" textLength="628" lengthAdjust="spacing"><textPath href="#service-circle">– what we do – what we do – what we do – what we do – what we do – what we do – what we do – what we do </textPath></text>
+                    </svg>
+                    <span></span>
+                </div>
+                <div class="desktop-slot">
+                    <div class="service-film" aria-hidden="true" hidden>
+                        <video muted loop playsinline preload="none" disablepictureinpicture></video>
+                    </div>
+                </div>
+            </div>
+            <p class="sr-only service-status" role="status"></p>
+        </section>
+
+        <section id="partners" class="partners frame" aria-labelledby="partners-title">
+            <h2 id="partners-title">We partner with forward-thinking enterprises and startups.</h2>
+            <ul class="partner-list" tabindex="0" aria-label="Partner stories, scroll horizontally">
+                <li class="partner">
+                    <img src="images/img-1.svg" alt="Terraformation" loading="lazy" decoding="async">
+                    <p>Scalable design for a global forest accelerator. We partnered with the growing climate tech startup to evolve their brand and web experience for a better future.</p>
+                </li>
+                <li class="partner">
+                    <img src="images/img-2.svg" alt="Coursera" loading="lazy" decoding="async">
+                    <p>Understanding what learners want. Using insights from user interviews, we helped the edtech startup Coursera evolve the UX of their MasterTrack® Certificate product to drive enrollment.</p>
+                </li>
+                <li class="partner">
+                    <img src="images/img-3.svg" alt="QED Investors" loading="lazy" decoding="async">
+                    <p>A trusted design partner for the premier VC in fintech. With strategy-led, systematic design, we help QED’s portfolio companies bring new brands and products to market.</p>
+                </li>
+                <li class="partner">
+                    <img src="images/img-4.svg" alt="Software AG" loading="lazy" decoding="async">
+                    <p>Bridging the gap for the connected enterprise. Using abstract 3D models, we created unique animation to show how Software AG helps businesses reach their digitally transformed future.</p>
+                </li>
+                <li class="partner">
+                    <img src="images/img-5.svg" alt="Qlik" loading="lazy" decoding="async">
+                    <p>Creative fuel for a leader in real-time data and analytics. Augmenting their marketing team, we helped Qlik drive engagement among internal and external audiences.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="work" class="projects frame" aria-labelledby="projects-title">
+            <h2 id="projects-title">Selected work</h2>
+            <div class="project-grid">
+                <article class="project" data-rellax-speed="-.35">
+                    <div class="project-image">
+                        <img src="images/img-1.jpg" alt="Blue and white cellular texture" width="830" height="1200" loading="lazy" decoding="async">
+                    </div>
+                    <h3>NewLimit</h3>
+                    <p>A biotechnology company working on cellular reprogramming and healthy aging.</p>
+                </article>
+                <article class="project" data-rellax-speed=".45">
+                    <div class="project-image">
+                        <img src="images/img-2.jpg" alt="Surf Internet van with a blue and white graphic" width="1200" height="2040" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Surf Internet</h3>
+                    <p>A fiber internet provider serving communities across the Great Lakes region.</p>
+                </article>
+                <article class="project" data-rellax-speed="-.25">
+                    <div class="project-image">
+                        <img src="images/img-3.jpg" alt="FocusVision research interface on a monitor" width="768" height="1200" loading="lazy" decoding="async">
+                    </div>
+                    <h3>FocusVision</h3>
+                    <p>Research tools that help teams understand the people behind their data.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="work-section" aria-labelledby="work-title">
+            <h2 id="work-title" class="display work-title frame">
+                <span class="display-row">Take a look</span>
+                <span class="display-row split-row">
+                    <span>at what</span><span class="rule" aria-hidden="true"></span><span>we can</span>
+                </span>
+                <span class="display-row end-row">do for you</span>
+            </h2>
+            <div class="work-actions">
+                <a class="work-link" href="#work">All work</a>
+                <button class="marquee-toggle" type="button" aria-controls="work-marquee" hidden>
+                    <span aria-hidden="true" class="marquee-toggle-icon"></span>
+                    <span class="marquee-toggle-label">Pause marquee</span>
+                </button>
+            </div>
+            <div id="work-marquee">
+                <div class="marquee">
+                    <div class="marquee-track"><span class="marquee-item">• Creative Solutions • Brand Identity • Digital Experiences<span class="marquee-end"> •</span></span></div>
+                </div>
+                <div class="marquee" data-direction="right">
+                    <div class="marquee-track"><span class="marquee-item">• Web Development • UX/UI Design • Motion Graphics<span class="marquee-end"> •</span></span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <section class="newsletter frame" aria-labelledby="newsletter-title">
+            <h2 id="newsletter-title">Fuel For Thought</h2>
+            <p>A casual hello from the RocketAir Crew filled with insights, inspiration, and good vibes only.</p>
+            <div class="newsletter-badge" aria-hidden="true">
+                <span>✳<br>RocketAir<br>News</span>
+                <img src="https://cdn.prod.website-files.com/6205ecdcec584c56193d6121/6246217a2a1efb208cb41ffa_badge-fueled_news.svg"
+                    alt="" width="132" height="132" loading="lazy" decoding="async">
+            </div>
+            <form class="newsletter-form" aria-describedby="newsletter-note">
+                <label for="email">Email</label>
+                <input id="email" type="email" autocomplete="email" placeholder="you@example.com" disabled>
+                <button class="pill" type="submit" disabled>Subscribe</button>
+                <p id="newsletter-note">Newsletter signup is unavailable on this demo.</p>
+            </form>
+        </section>
+        <div class="footer-directory">
+            <nav aria-label="Footer navigation">
+                <a href="#work"><span>Work</span></a>
+                <a href="#about"><span>About</span></a>
+                <a href="#services"><span>Services</span></a>
+                <a href="#partners"><span>Partners</span></a>
+                <a href="https://www.rocketair.com/"><span>Visit RocketAir</span></a>
+            </nav>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/company/rocketair/" aria-label="RocketAir on LinkedIn"><span aria-hidden="true">in</span></a>
+                <a href="https://www.rocketair.com/" aria-label="RocketAir website">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                        <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.92 6h-2.95a15.7 15.7 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.92 8ZM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96ZM4.26 14a8 8 0 0 1 0-4h3.38a16.6 16.6 0 0 0 0 4H4.26Zm.82 2h2.95c.32 1.25.78 2.44 1.38 3.56A8.03 8.03 0 0 1 5.08 16Zm2.95-8H5.08a8.03 8.03 0 0 1 4.33-3.56A15.7 15.7 0 0 0 8.03 8ZM12 19.96A13.9 13.9 0 0 1 10.09 16h3.82A13.9 13.9 0 0 1 12 19.96ZM14.34 14H9.66a14 14 0 0 1 0-4h4.68a14 14 0 0 1 0 4Zm.25 5.56c.6-1.12 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56ZM16.36 14a16.6 16.6 0 0 0 0-4h3.38a8 8 0 0 1 0 4h-3.38Z"/>
+                    </svg>
+                </a>
+            </div>
+            <p class="footer-credit">An unofficial frontend project inspired by RocketAir.</p>
+        </div>
+    </footer>
 </body>
-
 </html>
